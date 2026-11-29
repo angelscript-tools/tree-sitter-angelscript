@@ -44,6 +44,7 @@ npx tree-sitter test
 | [angelscript-debugger-example](https://github.com/angelscript-tools/angelscript-debugger-example) | A host that shows how to embed the debugger |
 | [angelscript-jit](https://github.com/angelscript-tools/angelscript-jit) | Optional JIT compiler |
 | [angelscript-engine](https://github.com/angelscript-tools/angelscript-engine) | Patched SDK builds for AngelScript 2.20 to 2.39 |
+| [angelscript-api-dumper](https://github.com/angelscript-tools/angelscript-api-dumper) | Writes `.as.predefined` stubs from a running engine |
 
 ## Acknowledgements
 
